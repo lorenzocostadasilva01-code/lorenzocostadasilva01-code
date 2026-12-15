@@ -19,3 +19,4 @@ Tenho experiência anterior administrativa na MRV Engenharia e estou buscando mi
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/lorenzo-costa-032552345
+- E-mal: lorenzocostadasilva01@gmail.com
