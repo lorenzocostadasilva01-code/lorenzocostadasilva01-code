@@ -14,7 +14,7 @@ Atualmente estudando Laravel e PostgreSQL.
 
 ## Trajetória
 
-Tenho experiência anterior administrativa na MRV Engenharia e estou buscando minha primeira oportunidade efetiva como desenvolvedor em Curitiba ou em trabalho remoto.
+Atualmente sou Assistente Administrativo na área de Desenvolvimento Imobiliário da MRV Engenharia, desde setembro de 2025, enquanto busco minha primeira oportunidade efetiva como Desenvolvedor Backend PHP Júnior em Curitiba ou remoto.
 
 ## Contato
 
