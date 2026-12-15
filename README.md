@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá, eu sou Lorenzo Costa
 
-<!--
-**lorenzocostadasilva01-code/lorenzocostadasilva01-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor backend PHP júnior em Curitiba, PR. Formado em CST em Análise e Desenvolvimento de Sistemas pela Universidade Positivo.
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- PHP
+- SQL
+- JavaScript
+- CSS
+- C
+
+Atualmente estudando Laravel e PostgreSQL.
+
+## Trajetória
+
+Tenho experiência anterior administrativa na MRV Engenharia e estou buscando minha primeira oportunidade efetiva como desenvolvedor em Curitiba ou em trabalho remoto.
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/lorenzo-costa-032552345
